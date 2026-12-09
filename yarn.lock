@@ -9,10 +9,10 @@
   dependencies:
     "@biomejs/biome" "~2.5.5"
 
-"@20minutes/s3rver@^5.0.0":
-  version "5.0.0"
-  resolved "https://registry.yarnpkg.com/@20minutes/s3rver/-/s3rver-5.0.0.tgz#93fce35aee15701d85bde15b659c72e8b072625e"
-  integrity sha512-NZJ4/d63nBOlAnyD/vtuZACz/R8Km2yz0WMiyH35XMCCZ7B6yGjLZw9jZK8RPJQImyjPhM/dollcY/W9ARMdQw==
+"@20minutes/s3rver@^5.0.3":
+  version "5.0.3"
+  resolved "https://registry.yarnpkg.com/@20minutes/s3rver/-/s3rver-5.0.3.tgz#0335b8f307b741969a28d0f5b7f218bd1584d793"
+  integrity sha512-TKOnsFZtL4o7uH4LgxuuSA4sqb4giKtbP+HXFI6tlOXtp2X03hHrlCZWXtWjZa07owE/TvUSQRKhA1HglElFGw==
   dependencies:
     "@koa/router" "^15.7.0"
     busboy "^1.6.0"
