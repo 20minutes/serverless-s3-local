@@ -7,7 +7,8 @@
     "start": "serverless offline --host 0.0.0.0 start"
   },
   "dependencies": {
-    "@20minutes/serverless-s3-local": "file:../.."
+    "@20minutes/serverless-s3-local": "file:../..",
+    "@aws-sdk/client-s3": "3.1185.0"
   },
   "type": "module"
 }

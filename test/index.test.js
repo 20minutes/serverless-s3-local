@@ -360,6 +360,7 @@ describe('ServerlessS3Local', () => {
         upload: {},
       },
     })
+    // biome-ignore lint/performance/noDelete: This fixture requires an absent property, not an undefined value.
     delete serverless.service.plugins
 
     const plugin = makePlugin(serverless)
