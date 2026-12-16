@@ -31,7 +31,7 @@
     "LICENSE"
   ],
   "dependencies": {
-    "@20minutes/s3rver": "^5.0.3",
+    "@20minutes/s3rver": "^5.0.4",
     "@aws-sdk/client-s3": "^3.1189.0",
     "serverless-offline": "^13.0.0"
   },

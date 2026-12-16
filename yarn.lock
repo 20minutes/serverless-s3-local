@@ -9,20 +9,20 @@
   dependencies:
     "@biomejs/biome" "~2.6.11"
 
-"@20minutes/s3rver@^5.0.3":
-  version "5.0.3"
-  resolved "https://registry.yarnpkg.com/@20minutes/s3rver/-/s3rver-5.0.3.tgz#0335b8f307b741969a28d0f5b7f218bd1584d793"
-  integrity sha512-TKOnsFZtL4o7uH4LgxuuSA4sqb4giKtbP+HXFI6tlOXtp2X03hHrlCZWXtWjZa07owE/TvUSQRKhA1HglElFGw==
+"@20minutes/s3rver@^5.0.4":
+  version "5.0.4"
+  resolved "https://registry.yarnpkg.com/@20minutes/s3rver/-/s3rver-5.0.4.tgz#2c74e2b6c15a60998538e731e79ff7e9a96127d4"
+  integrity sha512-Z7J5uFW5g6qJkldU/iE9yHcSe68sbpeWVN8vjEmt+S8d6NR2aCaBILRlX5AnKGld69MdYGxWUymyUrqboO+Hfg==
   dependencies:
     "@koa/router" "^15.7.0"
     busboy "^1.6.0"
     cleye "^2.6.0"
     fast-xml-parser "^5.9.3"
-    he "^1.2.0"
+    he "^2.0.0"
     koa "^3.2.1"
     koa-logger "^4.0.0"
     lodash "^4.18.1"
-    statuses "^2.0.2"
+    statuses "^3.0.0"
     winston "^3.19.0"
 
 "@apidevtools/json-schema-ref-parser@^15.3.5":
@@ -2080,10 +2080,10 @@ hasown@^2.0.2:
   dependencies:
     function-bind "^1.1.2"
 
-he@^1.2.0:
-  version "1.2.0"
-  resolved "https://registry.yarnpkg.com/he/-/he-1.2.0.tgz#84ae65fa7eafb165fddb61566ae14baf05664f0f"
-  integrity sha512-F/1DnUGPopORZi0ni+CvrCgHQ5FyEAHRLSApuYWMmrbSwoN2Mn/7k+Gl38gJnR7yyDZk6WLXwiGod1JOWNDKGw==
+he@^2.0.0:
+  version "2.0.0"
+  resolved "https://registry.yarnpkg.com/he/-/he-2.0.0.tgz#fcbb797908ada37e168cac3ec27ce8da975ff082"
+  integrity sha512-0jE+JPv08nhXWmI1dULybzqNt34RbkH6Ul6V4cmDONpjYx1SfyObKF38FJLaJ1K7WWD93LWL9lewzk4E1Ria4A==
 
 http-assert@^1.5.0:
   version "1.5.0"
@@ -3083,10 +3083,15 @@ stack-trace@0.0.x:
   resolved "https://registry.yarnpkg.com/statuses/-/statuses-1.5.0.tgz#161c7dac177659fd9811f43771fa99381478628c"
   integrity sha512-OpZ3zP+jT1PI7I8nemJX4AKmAX070ZkYPVWV/AaKTJl+tXCTGyVdC1a4SL8RUQYEwk/f34ZX8UTykN68FwrqAA==
 
-statuses@^2.0.1, statuses@^2.0.2, statuses@~2.0.2:
+statuses@^2.0.1, statuses@~2.0.2:
   version "2.0.2"
   resolved "https://registry.yarnpkg.com/statuses/-/statuses-2.0.2.tgz#8f75eecef765b5e1cfcdc080da59409ed424e382"
   integrity sha512-DvEy55V3DB7uknRo+4iOGT5fP1slR8wQohVdknigZPMpMstaKJQWhwiYBACJE3Ul2pTnATihhBYnRhZQHGBiRw==
+
+statuses@^3.0.0:
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/statuses/-/statuses-3.0.0.tgz#2fe13c6e7503e5ec15ac1f4db99e79831a087b7d"
+  integrity sha512-JkSC3LHLaIe5/XmQPeeZV97aROrV/pOdoGtkvpeMXooPEWJ6v1dKKHbThwNeg+DsgQlXnywNF3K3Hrze+NH60A==
 
 std-env@^4.3.0:
   version "4.3.0"
